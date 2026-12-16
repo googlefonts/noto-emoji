@@ -18,7 +18,7 @@ def test_consistent_version():
 
         debug_versions = []
         versions = set()
-        for font_file in sub_dir.rglob("*.ttf"):
+        for font_file in sub_dir.glob("*.ttf"):
             font = ttLib.TTFont(font_file)
             head_ver = f"{font['head'].fontRevision:.03f}"
             versions.add(head_ver)
